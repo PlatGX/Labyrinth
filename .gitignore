@@ -76,3 +76,5 @@ DerivedDataCache/*
 Content/EgyptianTemple/Levels/EgyptianTemple.umap
 Content/Labyrinth/Maps/Labyrinth.umap
 Content/Labyrinth/Maps/Labyrinth.umap
+*.uasset
+*.umap
